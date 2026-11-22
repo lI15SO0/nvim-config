@@ -13,5 +13,6 @@ api.plugin = require("api.plugin")
 api.snip = require("api.snip")
 api.tbl = require("api.tbl")
 api.functools = require("api.functools")
+api.platform = require("api.platform")
 
 return api
