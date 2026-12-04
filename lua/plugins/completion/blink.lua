@@ -5,7 +5,7 @@ local gh = api.plugin.gh
 
 vim.pack.add({
 	{ src = gh("lI15SO0/lI15SO0_Snippets") },
-	{ src = gh("lI15SO0/friendly-snippets") },
+	{ src = gh("rafamadriz/friendly-snippets") },
 	{
 		src = gh("saghen/blink.cmp"),
 		version = vim.version.range('1.*')
